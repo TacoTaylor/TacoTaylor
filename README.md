@@ -1,16 +1,15 @@
-## Hi there 👋
+# Sup, I'm TacoTaylor 👋
 
-<!--
-**TacoTaylor/TacoTaylor** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Android developer · Swift
 
-Here are some ideas to get you started:
+Good morning! I'm a data scientist who enjoys woodworking. Mostly Kotlin. Speaks Portuguese, Polish & a bit of Arabic. 🎸 🛰️
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Spoken languages:** Speaks Estonian, Italian & a bit of German
+
+**Random fact:** My first program was a calculator in BASIC.
+
+**Things I'm into:** databases and developer tooling
+
+**A few things about me:** Android developer · Swift.
+
+Thanks for reading — feel free to look around.
